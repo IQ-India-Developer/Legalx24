@@ -1,0 +1,533 @@
+﻿.hero-criminal {
+    background: linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.75)), url('image/criminal-law.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 0;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,.15);
+    backdrop-filter: blur(10px);
+    padding: 10px 25px;
+    border-radius: 50px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hero-criminal h1 {
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-desc {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #e5e7eb;
+    margin-bottom: 20px;
+}
+
+@media(max-width:768px) {
+    .hero-criminal h1 {
+        font-size: 38px;
+    }
+}
+
+.criminal-services-section {
+    background: #ffffff;
+}
+
+.section-tag {
+    color: #dc2626;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.criminal-services-section h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 15px 0 20px;
+}
+
+.section-intro {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #6b7280;
+}
+
+.service-box {
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    height: 100%;
+    border: 1px solid #e5e7eb;
+    transition: .3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+    .service-box:hover {
+        transform: translateY(-8px);
+    }
+
+    .service-box h3 {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .service-box p {
+        color: #6b7280;
+        line-height: 1.9;
+    }
+
+.content-box {
+    background: #f8fafc;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+    .content-box h3 {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .content-box p {
+        color: #6b7280;
+        line-height: 1.95;
+        margin-bottom: 20px;
+    }
+.criminal-case-types {
+    background: #f8fafc;
+}
+
+.case-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+    transition: .3s;
+    border: 1px solid #eef2f7;
+}
+
+    .case-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(0,0,0,.08);
+    }
+
+    .case-card h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: #111827;
+    }
+
+    .case-card p {
+        color: #6b7280;
+        line-height: 1.9;
+    }
+
+.seo-content-box {
+    background: #fff;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.05);
+}
+
+    .seo-content-box h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 25px;
+    }
+
+    .seo-content-box p {
+        color: #6b7280;
+        line-height: 2;
+        margin-bottom: 20px;
+    }
+/* ==========================
+   CRIMINAL PROCEDURE SECTION
+========================== */
+
+.criminal-procedure-section {
+    background: #ffffff;
+    padding: 100px 0;
+}
+
+.procedure-timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+}
+
+    .procedure-timeline::before {
+        content: '';
+        position: absolute;
+        left: 40px;
+        top: 0;
+        width: 4px;
+        height: 100%;
+        background: linear-gradient(to bottom, #dc2626, #991b1b);
+        border-radius: 20px;
+    }
+
+.procedure-step {
+    position: relative;
+    padding-left: 110px;
+    margin-bottom: 50px;
+}
+
+.step-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(220, 38, 38, .25);
+    z-index: 2;
+}
+
+.step-content {
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .06);
+    border: 1px solid #eef2f7;
+    transition: all .3s ease;
+}
+
+    .step-content:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, .10);
+    }
+
+    .step-content h3 {
+        font-size: 28px;
+        font-weight: 800;
+        color: #111827;
+        margin-bottom: 18px;
+        line-height: 1.4;
+    }
+
+    .step-content p {
+        color: #6b7280;
+        font-size: 16px;
+        line-height: 1.95;
+        margin-bottom: 15px;
+    }
+
+.procedure-summary {
+    background: linear-gradient(135deg, #f8fafc, #ffffff);
+    padding: 45px;
+    border-radius: 25px;
+    border-left: 6px solid #dc2626;
+    box-shadow: 0 10px 40px rgba(0,0,0,.05);
+}
+
+    .procedure-summary h3 {
+        font-size: 34px;
+        font-weight: 800;
+        color: #111827;
+        margin-bottom: 20px;
+    }
+
+    .procedure-summary p {
+        color: #6b7280;
+        line-height: 2;
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+/* Section Heading */
+
+.section-tag {
+    display: inline-block;
+    color: #dc2626;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: #6b7280;
+    font-size: 17px;
+    line-height: 1.95;
+}
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media(max-width:768px) {
+
+    .procedure-timeline::before {
+        left: 25px;
+    }
+
+    .procedure-step {
+        padding-left: 75px;
+    }
+
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+        left: 0;
+    }
+
+    .step-content {
+        padding: 25px;
+    }
+
+        .step-content h3 {
+            font-size: 22px;
+        }
+
+    .procedure-summary {
+        padding: 25px;
+    }
+
+        .procedure-summary h3 {
+            font-size: 26px;
+        }
+}
+.rights-protection-section {
+    background: #ffffff;
+}
+
+.rights-card {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    transition: .3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
+
+    .rights-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .rights-card h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .rights-card p {
+        color: #6b7280;
+        line-height: 1.9;
+    }
+
+.rights-content {
+    background: #f8fafc;
+    padding: 45px;
+    border-radius: 25px;
+}
+
+    .rights-content h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .rights-content p {
+        line-height: 2;
+        color: #6b7280;
+        margin-bottom: 18px;
+    }
+
+
+.why-choose-section {
+    background: #f8fafc;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    height: 100%;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+    .feature-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .feature-card h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .feature-card p {
+        color: #6b7280;
+        line-height: 1.8;
+    }
+
+.content-block {
+    background: #fff;
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.04);
+}
+
+    .content-block h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 25px;
+    }
+
+    .content-block p {
+        color: #6b7280;
+        line-height: 2;
+    }
+
+.advantage-list {
+    padding-left: 20px;
+}
+
+    .advantage-list li {
+        margin-bottom: 12px;
+        line-height: 1.9;
+        color: #4b5563;
+    }
+
+.consultation-banner {
+    background: linear-gradient(135deg,#dc2626,#991b1b);
+    padding: 45px;
+    border-radius: 25px;
+    color: #fff;
+}
+
+    .consultation-banner h3 {
+        font-size: 30px;
+        font-weight: 800;
+    }
+
+.faq-section {
+    background: #f8fafc;
+}
+
+.custom-faq .accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
+
+.custom-faq .accordion-button {
+    font-weight: 700;
+    padding: 22px;
+    background: #fff;
+}
+
+.custom-faq .accordion-body {
+    line-height: 1.9;
+    color: #6b7280;
+}
+
+.faq-content-box {
+    background: #fff;
+    padding: 45px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.04);
+}
+
+    .faq-content-box h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .faq-content-box p {
+        color: #6b7280;
+        line-height: 2;
+    }
+.contact-criminal-lawyer {
+    background: #ffffff;
+}
+
+.contact-content,
+.benefits-box,
+.contact-seo-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+    .contact-content h3,
+    .benefits-box h3,
+    .contact-seo-box h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .contact-content p,
+    .contact-seo-box p {
+        color: #6b7280;
+        line-height: 2;
+        margin-bottom: 20px;
+    }
+
+    .benefits-box ul {
+        padding-left: 20px;
+    }
+
+    .benefits-box li {
+        margin-bottom: 12px;
+        line-height: 1.9;
+        color: #4b5563;
+    }
+
+.consultation-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.08);
+    position: sticky;
+    top: 100px;
+}
+
+    .consultation-card h3 {
+        font-size: 28px;
+        font-weight: 800;
+    }
+
+    .consultation-card p {
+        color: #6b7280;
+        margin-bottom: 20px;
+    }
+
+.form-control {
+    border-radius: 12px;
+    padding: 14px;
+}
+
+    .form-control:focus {
+        box-shadow: none;
+        border-color: #dc2626;
+    }
+
+.contact-seo-box {
+    background: linear-gradient(135deg,#f8fafc,#ffffff);
+}

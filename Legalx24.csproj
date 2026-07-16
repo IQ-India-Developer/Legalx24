@@ -1,0 +1,476 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{66BE868F-4378-4688-A750-0350132118C8}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Legalx24</RootNamespace>
+    <AssemblyName>Legalx24</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44350</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="AccidentClaimLawyer.aspx" />
+    <Content Include="ArbitrationLawyer.aspx" />
+    <Content Include="BailLawyer.aspx" />
+    <Content Include="BankingLawyer.aspx" />
+    <Content Include="ChequeBounceLawyer.aspx" />
+    <Content Include="ChildCustodyLawyer.aspx" />
+    <Content Include="CivilLawyer.aspx" />
+    <Content Include="ConstitutionalLawyer.aspx" />
+    <Content Include="ConsumerLawyer.aspx" />
+    <Content Include="Contact.aspx" />
+    <Content Include="CopyrightLawyer.aspx" />
+    <Content Include="CorporateLawyer.aspx" />
+    <Content Include="CriminalLawyer.aspx" />
+    <Content Include="css\allpage.css" />
+    <Content Include="css\page.css" />
+    <Content Include="css\site.css" />
+    <Content Include="CyberCrimeLawyer.aspx" />
+    <Content Include="DebtRecoveryLawyer.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="DivorceLawyer.aspx" />
+    <Content Include="DomesticViolenceLawyer.aspx" />
+    <Content Include="FamilyLawyer.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="GSTLawyer.aspx" />
+    <Content Include="HighCourtLawyer.aspx" />
+    <Content Include="img\about-legal.jpg" />
+    <Content Include="img\about.jpg" />
+    <Content Include="img\corporate-law.jpg" />
+    <Content Include="img\criminal-law.jpg" />
+    <Content Include="img\family-law.jpg" />
+    <Content Include="img\hero-law.jpg" />
+    <Content Include="img\legallogos.png" />
+    <Content Include="img\property-law.jpg" />
+    <Content Include="ImmigrationLawyer.aspx" />
+    <Content Include="IntellectualPropertyLawyer.aspx" />
+    <Content Include="js\site.js" />
+    <Content Include="LabourLawyer.aspx" />
+    <Content Include="LegalNoticeLawyer.aspx" />
+    <Content Include="MatrimonialLawyer.aspx" />
+    <Content Include="MedicalNegligenceLawyer.aspx" />
+    <Content Include="NDPSLawyer.aspx" />
+    <Content Include="PatentLawyer.aspx" />
+    <Content Include="PracticeArea.aspx" />
+    <Content Include="PropertyLawyer.aspx" />
+    <Content Include="PublicInterestLitigationLawyer.aspx" />
+    <Content Include="RealEstateLawyer.aspx" />
+    <Content Include="RERALawyer.aspx" />
+    <Content Include="StartupLawyer.aspx" />
+    <Content Include="SupremeCourtLawyer.aspx" />
+    <Content Include="TaxLawyer.aspx" />
+    <Content Include="TrademarkLawyer.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="WhiteCollarCrimeLawyer.aspx" />
+    <Content Include="WritPetitionLawyer.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccidentClaimLawyer.aspx.cs">
+      <DependentUpon>AccidentClaimLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccidentClaimLawyer.aspx.designer.cs">
+      <DependentUpon>AccidentClaimLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ArbitrationLawyer.aspx.cs">
+      <DependentUpon>ArbitrationLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ArbitrationLawyer.aspx.designer.cs">
+      <DependentUpon>ArbitrationLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BailLawyer.aspx.cs">
+      <DependentUpon>BailLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BailLawyer.aspx.designer.cs">
+      <DependentUpon>BailLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BankingLawyer.aspx.cs">
+      <DependentUpon>BankingLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BankingLawyer.aspx.designer.cs">
+      <DependentUpon>BankingLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChequeBounceLawyer.aspx.cs">
+      <DependentUpon>ChequeBounceLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChequeBounceLawyer.aspx.designer.cs">
+      <DependentUpon>ChequeBounceLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChildCustodyLawyer.aspx.cs">
+      <DependentUpon>ChildCustodyLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChildCustodyLawyer.aspx.designer.cs">
+      <DependentUpon>ChildCustodyLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CivilLawyer.aspx.cs">
+      <DependentUpon>CivilLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CivilLawyer.aspx.designer.cs">
+      <DependentUpon>CivilLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConstitutionalLawyer.aspx.cs">
+      <DependentUpon>ConstitutionalLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ConstitutionalLawyer.aspx.designer.cs">
+      <DependentUpon>ConstitutionalLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConsumerLawyer.aspx.cs">
+      <DependentUpon>ConsumerLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ConsumerLawyer.aspx.designer.cs">
+      <DependentUpon>ConsumerLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CopyrightLawyer.aspx.cs">
+      <DependentUpon>CopyrightLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CopyrightLawyer.aspx.designer.cs">
+      <DependentUpon>CopyrightLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorporateLawyer.aspx.cs">
+      <DependentUpon>CorporateLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorporateLawyer.aspx.designer.cs">
+      <DependentUpon>CorporateLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CriminalLawyer.aspx.cs">
+      <DependentUpon>CriminalLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CriminalLawyer.aspx.designer.cs">
+      <DependentUpon>CriminalLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CyberCrimeLawyer.aspx.cs">
+      <DependentUpon>CyberCrimeLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CyberCrimeLawyer.aspx.designer.cs">
+      <DependentUpon>CyberCrimeLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DebtRecoveryLawyer.aspx.cs">
+      <DependentUpon>DebtRecoveryLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DebtRecoveryLawyer.aspx.designer.cs">
+      <DependentUpon>DebtRecoveryLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DivorceLawyer.aspx.cs">
+      <DependentUpon>DivorceLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DivorceLawyer.aspx.designer.cs">
+      <DependentUpon>DivorceLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DomesticViolenceLawyer.aspx.cs">
+      <DependentUpon>DomesticViolenceLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DomesticViolenceLawyer.aspx.designer.cs">
+      <DependentUpon>DomesticViolenceLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FamilyLawyer.aspx.cs">
+      <DependentUpon>FamilyLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FamilyLawyer.aspx.designer.cs">
+      <DependentUpon>FamilyLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="GSTLawyer.aspx.cs">
+      <DependentUpon>GSTLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GSTLawyer.aspx.designer.cs">
+      <DependentUpon>GSTLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HighCourtLawyer.aspx.cs">
+      <DependentUpon>HighCourtLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HighCourtLawyer.aspx.designer.cs">
+      <DependentUpon>HighCourtLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ImmigrationLawyer.aspx.cs">
+      <DependentUpon>ImmigrationLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ImmigrationLawyer.aspx.designer.cs">
+      <DependentUpon>ImmigrationLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IntellectualPropertyLawyer.aspx.cs">
+      <DependentUpon>IntellectualPropertyLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IntellectualPropertyLawyer.aspx.designer.cs">
+      <DependentUpon>IntellectualPropertyLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LabourLawyer.aspx.cs">
+      <DependentUpon>LabourLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LabourLawyer.aspx.designer.cs">
+      <DependentUpon>LabourLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LegalNoticeLawyer.aspx.cs">
+      <DependentUpon>LegalNoticeLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LegalNoticeLawyer.aspx.designer.cs">
+      <DependentUpon>LegalNoticeLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MatrimonialLawyer.aspx.cs">
+      <DependentUpon>MatrimonialLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MatrimonialLawyer.aspx.designer.cs">
+      <DependentUpon>MatrimonialLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MedicalNegligenceLawyer.aspx.cs">
+      <DependentUpon>MedicalNegligenceLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MedicalNegligenceLawyer.aspx.designer.cs">
+      <DependentUpon>MedicalNegligenceLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NDPSLawyer.aspx.cs">
+      <DependentUpon>NDPSLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NDPSLawyer.aspx.designer.cs">
+      <DependentUpon>NDPSLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PatentLawyer.aspx.cs">
+      <DependentUpon>PatentLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PatentLawyer.aspx.designer.cs">
+      <DependentUpon>PatentLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PracticeArea.aspx.cs">
+      <DependentUpon>PracticeArea.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PracticeArea.aspx.designer.cs">
+      <DependentUpon>PracticeArea.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertyLawyer.aspx.cs">
+      <DependentUpon>PropertyLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PropertyLawyer.aspx.designer.cs">
+      <DependentUpon>PropertyLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PublicInterestLitigationLawyer.aspx.cs">
+      <DependentUpon>PublicInterestLitigationLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PublicInterestLitigationLawyer.aspx.designer.cs">
+      <DependentUpon>PublicInterestLitigationLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RealEstateLawyer.aspx.cs">
+      <DependentUpon>RealEstateLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RealEstateLawyer.aspx.designer.cs">
+      <DependentUpon>RealEstateLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RERALawyer.aspx.cs">
+      <DependentUpon>RERALawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RERALawyer.aspx.designer.cs">
+      <DependentUpon>RERALawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="StartupLawyer.aspx.cs">
+      <DependentUpon>StartupLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StartupLawyer.aspx.designer.cs">
+      <DependentUpon>StartupLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SupremeCourtLawyer.aspx.cs">
+      <DependentUpon>SupremeCourtLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SupremeCourtLawyer.aspx.designer.cs">
+      <DependentUpon>SupremeCourtLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TaxLawyer.aspx.cs">
+      <DependentUpon>TaxLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TaxLawyer.aspx.designer.cs">
+      <DependentUpon>TaxLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TrademarkLawyer.aspx.cs">
+      <DependentUpon>TrademarkLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TrademarkLawyer.aspx.designer.cs">
+      <DependentUpon>TrademarkLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Utility.cs" />
+    <Compile Include="WhiteCollarCrimeLawyer.aspx.cs">
+      <DependentUpon>WhiteCollarCrimeLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WhiteCollarCrimeLawyer.aspx.designer.cs">
+      <DependentUpon>WhiteCollarCrimeLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WritPetitionLawyer.aspx.cs">
+      <DependentUpon>WritPetitionLawyer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WritPetitionLawyer.aspx.designer.cs">
+      <DependentUpon>WritPetitionLawyer.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Site.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>62056</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44350/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+</Project>

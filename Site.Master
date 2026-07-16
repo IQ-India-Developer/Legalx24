@@ -1,0 +1,235 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="Legalx24.Site" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title></title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="/css/site.css" rel="stylesheet" />
+    <link href="/css/page.css" rel="stylesheet" />
+    <link href="/css/allpage.css" rel="stylesheet" />
+<asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder></head>
+
+<body>
+
+<form id="form1" runat="server">
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap">
+                <div>
+                    <i class="fa fa-phone"></i> +91 9555580458
+                    <span class="mx-3">|</span>
+                    <i class="fa fa-envelope"></i> info@legalx24.com
+                </div>
+
+                <div>
+                    Free Legal Consultation Available
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light legal-navbar sticky-top">        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="/">
+                <img src="https://legalx24.com/img/legallogos.png" alt="Legalx24"/>
+            </a>
+
+                 <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMain"
+                        aria-controls="navbarMain"
+                        aria-expanded="false">
+
+                        <span class="navbar-toggler-icon"></span>
+
+                  </button>
+          
+            <!-- Dynamic Menu -->
+            <div class="collapse navbar-collapse" id="navbarMain">
+
+                <ul class="navbar-nav mx-auto">
+                    <asp:Literal ID="_LiteralNavDesktop" runat="server"></asp:Literal>
+                </ul>
+
+                <a href="Contact.aspx"
+                    class="btn btn-consultation">
+                    Free Consultation
+                </a>
+
+            </div>
+        </div>
+    </nav>
+   
+    <!-- PAGE CONTENT -->
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+    </asp:ContentPlaceHolder>
+
+   
+
+    <!-- FOOTER -->
+    <footer class="footer-legal">
+
+        <div class="container">
+
+            <div class="row g-4 align-items-start">
+
+                <div class="col-lg-3">
+                    <h3>Legalx24</h3>
+
+                    <p>
+                        Trusted legal services across India.
+                        Professional legal consultation for individuals,
+                        startups and businesses.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h5>Services</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="Criminal-Lawyer">Criminal Law</a></li>
+                        <li><a href="Family-Lawyer">Family Law</a></li>
+                        <li><a href="Property-Lawyer">Property Law</a></li>
+                        <li><a href="Corporate-Lawyer">Corporate Law</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="Legalx24">Home</a></li>
+                        <li><a href="About Legalx24 in _#City#_">About Us</a></li>
+                        <li><a href="Contact">Contact Us</a></li>
+                        <li><a href="Practice-Area">Practice Area</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5">
+
+   <div class="footer-widget">
+
+    <!-- Tabs -->
+    <div class="footer-tabs d-flex">
+
+        <button type="button"
+                id="tab-testimonials"
+                class="tab-btn active flex-fill"
+                onclick="switchTab('testimonials')">
+            <i class="fas fa-city me-1"></i> Locality
+        </button>
+
+        <button type="button"
+                id="tab-location"
+                class="tab-btn flex-fill"
+                onclick="switchTab('location')">
+            <i class="fas fa-map-marker-alt me-1"></i> Location
+        </button>
+
+        <button type="button"
+                id="tab-linked"
+                class="tab-btn flex-fill"
+                onclick="switchTab('linked')">
+            <i class="fas fa-link me-1"></i> Linked Sites
+        </button>
+
+    </div>
+
+    <!-- Content -->
+    <div class="footer-content p-3">
+
+        <!-- Locality -->
+        <div id="content-testimonials"
+             class="footer-pane active">
+
+            <div class="location-scroll">
+               <asp:Literal ID="_LiteralLocalityAll"
+             runat="server"></asp:Literal>
+            </div>
+
+        </div>
+
+        <!-- Location -->
+        <div id="content-location"
+             class="footer-pane">
+
+            <div class="location-scroll">
+               <asp:Literal ID="_LiteralLocationAll"
+  runat="server"></asp:Literal>  
+            </div>
+
+        </div>
+
+        <!-- Linked Sites -->
+        <div id="content-linked"
+             class="footer-pane">
+            
+            <ul class="footer-links-list">
+                <li>
+                    <a href="https://success24.in">
+                        Success24
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+               
+            <hr />
+
+            <div class="text-center">
+                © 2026 Legalx24. All Rights Reserved.
+            </div>
+
+        </div>
+ </div>
+ </div>
+    </footer>
+    <!-- Call -->
+<a href="tel:+919555580458" class="call-btn">
+    <i class="fas fa-phone-alt"></i>
+</a>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/919555580458"
+        class="whatsapp-btn"
+        target="_blank">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+</form>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/js/site.js"></script>
+
+</body>
+</html>
