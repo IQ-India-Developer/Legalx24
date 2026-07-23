@@ -68,8 +68,7 @@
                     <asp:Literal ID="_LiteralNavDesktop" runat="server"></asp:Literal>
                 </ul>
 
-                <a href="Contact.aspx"
-                    class="btn btn-consultation">
+               <a href="Contact-Us-in-_#City#_" class="btn btn-consultation">
                     Free Consultation
                 </a>
 
@@ -111,10 +110,10 @@
                     <h5>Services</h5>
 
                     <ul class="footer-links">
-                        <li><a href="Criminal-Lawyer">Criminal Law</a></li>
-                        <li><a href="Family-Lawyer">Family Law</a></li>
-                        <li><a href="Property-Lawyer">Property Law</a></li>
-                        <li><a href="Corporate-Lawyer">Corporate Law</a></li>
+                        <li><a href="Criminal-Lawyer-in-Delhi">Criminal Law</a></li>
+                        <li><a href="Family-Lawyer-in-Delhi">Family Law</a></li>
+                        <li><a href="Property-Lawyer-in-Delhi">Property Law</a></li>
+                        <li><a href="Corporate-Lawyer-in-Delhi">Corporate Law</a></li>
                     </ul>
                 </div>
 
@@ -122,10 +121,9 @@
                     <h5>Quick Links</h5>
 
                     <ul class="footer-links">
-                        <li><a href="Legalx24">Home</a></li>
-                        <li><a href="About Legalx24 in _#City#_">About Us</a></li>
-                        <li><a href="Contact">Contact Us</a></li>
-                        <li><a href="Practice-Area">Practice Area</a></li>
+                        <li><a href="About-Legalx24-in-Delhi">About Us</a></li>
+                        <li><a href="Contact-Us-in-Delhi">Contact Us</a></li>
+                        <li><a href="Practice-Area-in-Delhi">Practice Area</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-5">

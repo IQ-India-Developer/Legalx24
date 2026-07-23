@@ -31,7 +31,7 @@
 
                 <div class="hero-buttons">
 
-                    <a href="Contact.aspx"
+                    <a href="Contact-Us-in-_#City#_"
                         class="btn btn-warning btn-lg">
 
                         Free Consultation
@@ -44,7 +44,7 @@
 
             <div class="col-lg-5">
 
-                <img src="/assets/images/practice-areas.png"
+                <img src="https://legalx24.com/img/practice-areas.jpg"
                     class="img-fluid"
                     alt="Practice Areas">
 
@@ -95,7 +95,8 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="l,.CriminalLawyer.aspx" class="practice-box">
+                <a href="Criminal-Lawyer-in-_#City#_"
+                   class="practice-box">
 
                     <i class="fas fa-gavel"></i>
 
@@ -111,7 +112,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="CivilLawyer.aspx" class="practice-box">
+                <a href="Civil-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-scale-balanced"></i>
 
@@ -127,7 +128,8 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="PropertyLawyer.aspx" class="practice-box">
+                <a href="Property-Lawyer-in-_#City#_"
+                   class="practice-box">
 
                     <i class="fas fa-home"></i>
 
@@ -143,7 +145,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="MatrimonialLawyer.aspx" class="practice-box">
+                <a href="Matrimonial-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-users"></i>
 
@@ -159,7 +161,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="CorporateLawyer.aspx" class="practice-box">
+                <a href="Corporate-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-briefcase"></i>
 
@@ -175,7 +177,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="ConsumerLawyer.aspx" class="practice-box">
+                <a href="Consumer-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-shopping-cart"></i>
 
@@ -191,7 +193,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="CyberCrimeLawyer.aspx" class="practice-box">
+                <a href="CyberCrime-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-shield-alt"></i>
 
@@ -207,7 +209,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="NDPSLawyer.aspx" class="practice-box">
+                <a href="NDPS-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-balance-scale"></i>
 
@@ -223,7 +225,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="LegalNoticeLawyer.aspx" class="practice-box">
+                <a href="LegalNotice-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-file-signature"></i>
 
@@ -239,7 +241,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="MedicalNegligenceLawyer.aspx" class="practice-box">
+                <a href="Medical-Negligence-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-user-doctor"></i>
 
@@ -255,7 +257,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="PublicInterestLitigationLawyer.aspx" class="practice-box">
+                <a href="Public-Interest-Litigation-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-landmark"></i>
 
@@ -271,7 +273,7 @@
 
             <div class="col-lg-3 col-md-6">
 
-                <a href="WritPetitionLawyer.aspx" class="practice-box">
+                <a href="Writ-Petition-Lawyer-in-_#City#_" class="practice-box">
 
                     <i class="fas fa-scroll"></i>
 

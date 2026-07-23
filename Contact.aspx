@@ -55,7 +55,7 @@
 
             <div class="col-lg-5">
 
-                <img src="/assets/images/contact-banner.png"
+                <img src="https://legalx24.com/img/contact.jpg"
                     class="img-fluid">
 
             </div>
@@ -211,7 +211,7 @@
 
                     </h3>
 
-                    <form>
+                    <div>
 
                         <div class="row">
 
@@ -330,7 +330,7 @@
 
                         </div>
 
-                    </form>
+                    </div>
 
                 </div>
 

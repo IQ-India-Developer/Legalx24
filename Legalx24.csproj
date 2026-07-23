@@ -93,14 +93,13 @@
     <Content Include="Global.asax" />
     <Content Include="GSTLawyer.aspx" />
     <Content Include="HighCourtLawyer.aspx" />
+    <Content Include="img\about-hero.jpg" />
     <Content Include="img\about-legal.jpg" />
     <Content Include="img\about.jpg" />
-    <Content Include="img\corporate-law.jpg" />
-    <Content Include="img\criminal-law.jpg" />
-    <Content Include="img\family-law.jpg" />
+    <Content Include="img\contact.jpg" />
     <Content Include="img\hero-law.jpg" />
     <Content Include="img\legallogos.png" />
-    <Content Include="img\property-law.jpg" />
+    <Content Include="img\practice-area.jpg" />
     <Content Include="ImmigrationLawyer.aspx" />
     <Content Include="IntellectualPropertyLawyer.aspx" />
     <Content Include="js\site.js" />

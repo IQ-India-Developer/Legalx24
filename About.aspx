@@ -30,14 +30,14 @@
 
                 <div class="hero-buttons">
 
-                    <a href="Contact.aspx"
+                    <a href="Contact-Us-in-_#City#_"
                         class="btn btn-warning">
 
                         Free Consultation
 
                     </a>
 
-                    <a href="PracticeArea.aspx"
+                    <a href="Practice-Area-in-_#City#_"
                         class="btn btn-outline-light">
 
                         Explore Services
@@ -50,7 +50,7 @@
 
             <div class="col-lg-5">
 
-                <img src="/assets/images/about-lawyer.png"
+                <img src="https://legalx24.com/img/about-hero.jpg"
                     class="img-fluid">
 
             </div>
@@ -76,7 +76,7 @@
 
                 <div class="about-image">
 
-                    <img src="/assets/images/about-company.jpg"
+                    <img src="https://legalx24.com/img/about1.jpg"
                         class="img-fluid rounded-4 shadow-lg"
                         alt="About LegalX24">
 
@@ -747,7 +747,7 @@
 
                     </p>
 
-                    <a href="CriminalLawyer.aspx">
+                    <a href="Criminal-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -773,7 +773,7 @@
 
                     </p>
 
-                    <a href="/MatrimonialLawyer.aspx">
+                    <a href="Matrimonial-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -799,7 +799,7 @@
 
                     </p>
 
-                    <a href="/PropertyLawyer.aspx">
+                    <a href="Property-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -825,7 +825,7 @@
 
                     </p>
 
-                    <a href="/CorporateLawyer.aspx">
+                    <a href="Corporate-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -851,7 +851,7 @@
 
                     </p>
 
-                    <a href="/ConsumerLawyer.aspx">
+                    <a href="Consumer-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -877,7 +877,7 @@
 
                     </p>
 
-                    <a href="/ArbitrationLawyer.aspx">
+                    <a href="Arbitration-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -903,7 +903,7 @@
 
                     </p>
 
-                    <a href="/CyberCrimeLawyer.aspx">
+                    <a href="Cyber-Crime-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -929,7 +929,7 @@
 
                     </p>
 
-                    <a href="/WritPetitionLawyer.aspx">
+                    <a href="Writ-Petition-Lawyer-in-_#City#_">
 
                         Learn More
 
@@ -1157,7 +1157,7 @@
 
                 <div class="team-card">
 
-                    <img src="/assets/images/team/criminal-lawyer.jpg"
+                    <img src="https://legalx24.com/img/criminal-lawyer.jpg"
                         class="img-fluid"
                         alt="Criminal Lawyer">
 
@@ -1185,7 +1185,7 @@
 
                 <div class="team-card">
 
-                    <img src="/assets/images/team/family-lawyer.jpg"
+                    <img src="https://legalx24.com/img/family-lawyer.jpg"
                         class="img-fluid"
                         alt="Family Lawyer">
 
@@ -1213,7 +1213,7 @@
 
                 <div class="team-card">
 
-                    <img src="/assets/images/team/corporate-lawyer.jpg"
+                    <img src="https://legalx24.com/img/corporate-lawyer.jpg"
                         class="img-fluid"
                         alt="Corporate Lawyer">
 
@@ -1241,7 +1241,7 @@
 
                 <div class="team-card">
 
-                    <img src="/assets/images/team/property-lawyer.jpg"
+                    <img src="https://legalx24.com/img/property-lawyer.jpg"
                         class="img-fluid"
                         alt="Property Lawyer">
 
@@ -1366,7 +1366,7 @@
 
             <div class="col-lg-6">
 
-                <img src="/assets/images/india-map.png"
+                <img src="https://legalx24.com/img/about2.jpg"
                      class="img-fluid"
                      alt="LegalX24 Presence Across India">
 
@@ -1413,7 +1413,7 @@
 
                 <div class="cta-buttons mt-5">
 
-                    <a href="/Contact.aspx" class="btn btn-warning btn-lg me-3 mb-3">
+                    <a href="Contact-Us-in-_#City#_" class="btn btn-warning btn-lg me-3 mb-3">
 
                         <i class="fas fa-calendar-check me-2"></i>
 
