@@ -383,53 +383,271 @@ body {
     }
 }
 
-/* ===== Dynamic Mega Menu ===== */
 
-.navbar-nav .group {
+/* =========================================
+   LEGALX24 - FULL WIDTH MEGA MENU
+   Advocatex24 Style
+========================================= */
+
+/* Navbar */
+
+.legal-navbar {
     position: relative;
+    z-index: 1000;
 }
 
-.mega-dropdown {
+    .legal-navbar .container {
+        position: static;
+    }
+
+    .legal-navbar .navbar-nav {
+        gap: 5px;
+        align-items: center;
+    }
+
+        .legal-navbar .navbar-nav > li {
+            list-style: none;
+        }
+
+            .legal-navbar .navbar-nav > li > a.nav-link {
+                color: var(--primary);
+                font-size: 14px;
+                font-weight: 600;
+                padding: 15px 13px;
+                text-decoration: none;
+                transition: all .25s ease;
+            }
+
+                .legal-navbar .navbar-nav > li > a.nav-link:hover {
+                    color: var(--secondary);
+                }
+
+/* Mega menu parent */
+
+.legal-mega-parent {
+    position: static !important;
+}
+
+.legal-mega-trigger {
+    display: flex !important;
+    align-items: center;
+    gap: 5px;
+}
+
+.mega-arrow {
+    font-size: 10px;
+    transition: transform .25s ease;
+}
+
+/* =========================================
+   FULL WIDTH DROPDOWN
+========================================= */
+
+.legal-mega-menu {
     display: none;
     position: absolute;
     top: 100%;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #fff;
-    min-width: 900px;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 15px 40px rgba(0,0,0,.15);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    background: #ffffff;
+    padding: 35px 0;
+    border-top: 3px solid var(--secondary);
+    border-bottom: 1px solid #e5e7eb;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.13);
     z-index: 9999;
-    border: 1px solid #eee;
 }
 
-.group:hover .mega-dropdown {
-    display: block;
-}
+/* Desktop hover */
 
-.mega-dropdown-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 25px;
-}
+@media (min-width: 992px) {
 
-.mega-dropdown a {
-    display: block;
-    padding: 8px 12px;
-    color: #0F172A;
-    text-decoration: none;
-    border-radius: 6px;
-}
-
-    .mega-dropdown a:hover {
-        background: #f8f9fa;
-        color: #D4AF37;
+    .legal-mega-parent:hover > .legal-mega-menu,
+    .legal-mega-parent:focus-within > .legal-mega-menu {
+        display: block;
     }
 
+    .legal-mega-parent:hover .mega-arrow {
+        transform: rotate(180deg);
+    }
+}
 
+/* =========================================
+   MEGA MENU INNER CONTAINER
+========================================= */
 
+.legal-mega-inner {
+    width: 100%;
+    max-width: 1320px;
+    padding: 0 25px;
+    margin: 0 auto;
+}
 
+/* Automatic category layout */
+
+.legal-mega-grid {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax(220px, 1fr) );
+    column-gap: 35px;
+    row-gap: 30px;
+    width: 100%;
+}
+
+/* Category column */
+
+.legal-mega-column {
+    min-width: 0;
+    padding: 5px 15px;
+    border-right: 1px solid #eeeeee;
+}
+
+    .legal-mega-column:last-child {
+        border-right: none;
+    }
+
+/* =========================================
+   CATEGORY HEADING
+========================================= */
+
+.legal-mega-heading {
+    display: block;
+    color: var(--primary) !important;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none !important;
+    padding: 8px 0 12px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--secondary);
+    transition: all .25s ease;
+}
+
+    .legal-mega-heading:hover {
+        color: #B58A20 !important;
+    }
+
+/* =========================================
+   SERVICE LINKS
+========================================= */
+
+.legal-mega-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+    .legal-mega-links li {
+        margin: 3px 0;
+    }
+
+        .legal-mega-links li a {
+            display: block;
+            color: #475569 !important;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none !important;
+            padding: 8px 10px;
+            border-radius: 5px;
+            transition: all .2s ease;
+        }
+
+            .legal-mega-links li a:hover {
+                background: #faf6e9;
+                color: #A78320 !important;
+                padding-left: 16px;
+            }
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .legal-navbar .navbar-nav {
+        align-items: stretch;
+        gap: 0;
+    }
+
+        .legal-navbar .navbar-nav > li > a.nav-link {
+            padding: 12px 10px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+    .legal-mega-parent {
+        position: relative !important;
+    }
+
+    .legal-mega-menu {
+        display: block;
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        border: none;
+        border-top: 2px solid var(--secondary);
+        border-radius: 0;
+        box-shadow: none;
+        background: #f8fafc;
+        transform: none;
+        max-height: 55vh;
+        overflow-y: auto;
+    }
+
+    .legal-mega-inner {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .legal-mega-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .legal-mega-column {
+        padding: 8px;
+        border-right: none;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .legal-mega-heading {
+        font-size: 14px;
+    }
+
+    .legal-mega-links li a {
+        font-size: 12px;
+        padding: 7px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 575px) {
+
+    .legal-mega-menu {
+        padding: 10px;
+    }
+
+    .legal-mega-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .legal-mega-column {
+        padding: 8px 5px;
+    }
+
+    .legal-mega-heading {
+        font-size: 14px;
+    }
+
+    .legal-mega-links li a {
+        font-size: 13px;
+    }
+}
+/* ===== Dynamic Footer  ===== */
     .footer-tabs button {
         flex: 1;
         border: none;

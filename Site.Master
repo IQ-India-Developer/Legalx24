@@ -17,9 +17,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link href="/css/site.css" rel="stylesheet" />
-    <link href="/css/page.css" rel="stylesheet" />
-    <link href="/css/allpage.css" rel="stylesheet" />
+   <link href="https://legalx24.com/css/layout.css" rel="stylesheet" />
+    <link href="https://legalx24.com/css/page.css" rel="stylesheet" />
+    <link href="https://legalx24.com/css/allpage.css" rel="stylesheet" />
+    <link href="https://legalx24.com/css/default.css" rel="stylesheet" />
+
 <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder></head>
 
 <body>
@@ -32,12 +34,21 @@
                 <div>
                     <i class="fa fa-phone"></i> +91 9555580458
                     <span class="mx-3">|</span>
-                    <i class="fa fa-envelope"></i> info@legalx24.com
+                    <i class="fa fa-envelope"></i> info@advocatex24.com
                 </div>
 
-                <div>
-                    Free Legal Consultation Available
-                </div>
+               
+           
+<div class="flex items-center justify-center">
+    <a href="/" class="legal-logo-box">
+        <img
+            src="https://legalx24.com/img/Legalex_logo.png"
+            alt="Legalex Services LLP Company Logo"
+        />
+    </a>
+</div>
+
+
             </div>
         </div>
     </div>
@@ -46,7 +57,7 @@
 <nav class="navbar navbar-expand-lg navbar-light legal-navbar sticky-top">        <div class="container">
 
             <!-- Logo -->
-            <a class="navbar-brand" href="/">
+            <a class="navbar-brand">
                 <img src="https://legalx24.com/img/legallogos.png" alt="Legalx24"/>
             </a>
 
@@ -68,9 +79,11 @@
                     <asp:Literal ID="_LiteralNavDesktop" runat="server"></asp:Literal>
                 </ul>
 
-               <a href="Contact-Us-in-_#City#_" class="btn btn-consultation">
-                    Free Consultation
-                </a>
+               <a id="lnkConsultation"
+                 runat="server"
+                 class="btn btn-consultation">
+                  Free Consultation
+              </a>
 
             </div>
         </div>
@@ -110,20 +123,20 @@
                     <h5>Services</h5>
 
                     <ul class="footer-links">
-                        <li><a href="Criminal-Lawyer-in-Delhi">Criminal Law</a></li>
-                        <li><a href="Family-Lawyer-in-Delhi">Family Law</a></li>
-                        <li><a href="Property-Lawyer-in-Delhi">Property Law</a></li>
-                        <li><a href="Corporate-Lawyer-in-Delhi">Corporate Law</a></li>
-                    </ul>
+                         <li><a id="lnkCriminal" runat="server">Criminal Law</a></li>
+                         <li><a id="lnkFamily" runat="server">Family Law</a></li>
+                         <li><a id="lnkProperty" runat="server">Property Law</a></li>
+                         <li><a id="lnkCorporate" runat="server">Corporate Law</a></li>
+                     </ul>
                 </div>
 
                 <div class="col-lg-2">
                     <h5>Quick Links</h5>
 
-                    <ul class="footer-links">
-                        <li><a href="About-Legalx24-in-Delhi">About Us</a></li>
-                        <li><a href="Contact-Us-in-Delhi">Contact Us</a></li>
-                        <li><a href="Practice-Area-in-Delhi">Practice Area</a></li>
+                   <ul class="footer-links">
+                        <li><a id="lnkAbout" runat="server">About Us</a></li>
+                        <li><a id="lnkContact" runat="server">Contact Us</a></li>
+                        <li><a id="lnkPractice" runat="server">Practice Area</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-5">
@@ -175,38 +188,48 @@
              class="footer-pane">
 
             <div class="location-scroll">
-               <asp:Literal ID="_LiteralLocationAll"
-  runat="server"></asp:Literal>  
+               <asp:Literal ID="_LiteralLocationAll" runat="server"></asp:Literal>  
             </div>
 
         </div>
 
         <!-- Linked Sites -->
-        <div id="content-linked"
-             class="footer-pane">
-            
-            <ul class="footer-links-list">
-                <li>
-                    <a href="https://success24.in">
-                        Success24
-                    </a>
-                </li>
-            </ul>
+       <!-- Linked Sites -->
+            <div id="content-linked"
+                 class="footer-pane">
 
-        </div>
+                <div class="location-scroll">
+
+                    <asp:Repeater ID="rptLinkedSites" runat="server">
+                        <ItemTemplate>
+
+                            <a href='<%# Eval("siteurl") %>'
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               title='<%# Eval("title") %>'>
+
+                                <%# Eval("title") %>
+
+                            </a>
+
+                        </ItemTemplate>
+                    </asp:Repeater>
+
+                </div>
+
+            </div>
 
     </div>
 
 </div>
                
-            <hr />
-
-            <div class="text-center">
-                © 2026 Legalx24. All Rights Reserved.
-            </div>
-
         </div>
  </div>
+                <hr />
+
+    <div class="text-center">
+        © 2026 Legalx24. All Rights Reserved.
+    </div>
  </div>
     </footer>
     <!-- Call -->
@@ -227,7 +250,41 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="/js/site.js"></script>
+<script src="https://legalx24.com/js/site.js"></script>
+    <script type="text/javascript">
+        (function () {
+            "use strict";
 
+            var faqItems = document.querySelectorAll(".lxp-faq-item");
+
+            faqItems.forEach(function (item) {
+                var question = item.querySelector(".lxp-faq-question");
+
+                if (!question) return;
+
+                question.addEventListener("click", function () {
+
+                    var isOpen = item.classList.contains("active");
+
+                    faqItems.forEach(function (otherItem) {
+                        otherItem.classList.remove("active");
+
+                        var otherQuestion = otherItem.querySelector(".lxp-faq-question");
+
+                        if (otherQuestion) {
+                            otherQuestion.setAttribute("aria-expanded", "false");
+                        }
+                    });
+
+                    if (!isOpen) {
+                        item.classList.add("active");
+                        question.setAttribute("aria-expanded", "true");
+                    }
+
+                });
+            });
+
+        })();
+    </script>
 </body>
 </html>

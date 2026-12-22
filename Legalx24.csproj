@@ -82,6 +82,7 @@
     <Content Include="CorporateLawyer.aspx" />
     <Content Include="CriminalLawyer.aspx" />
     <Content Include="css\allpage.css" />
+    <Content Include="css\home.css" />
     <Content Include="css\page.css" />
     <Content Include="css\site.css" />
     <Content Include="CyberCrimeLawyer.aspx" />
@@ -98,6 +99,7 @@
     <Content Include="img\about.jpg" />
     <Content Include="img\contact.jpg" />
     <Content Include="img\hero-law.jpg" />
+    <Content Include="img\Legalex_logo.png" />
     <Content Include="img\legallogos.png" />
     <Content Include="img\practice-area.jpg" />
     <Content Include="ImmigrationLawyer.aspx" />

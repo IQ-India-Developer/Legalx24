@@ -60,7 +60,7 @@ namespace Legalx24
                     string widgetType = Convert.ToString(Page.RouteData.Values["WidgetType"]);
 
                     if (String.IsNullOrEmpty(widgetType))
-                        Utility._GetMainContentText("33", _LiteralContent, null, null);
+                        Utility._GetMainContentText("792", _LiteralContent, null, null);
                     else
                         Utility._SetPageContents(_LiteralContent, null, null);
                 }

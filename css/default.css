@@ -1,0 +1,651 @@
+﻿:root {
+    --lx-primary: var(--primary, #0f2942);
+    --lx-dark: var(--dark, #071321);
+    --lx-secondary: var(--secondary, #d4af37);
+    --lx-gold-soft: rgba(212, 175, 55, 0.16);
+    --lx-light: var(--light, #f4f6f9);
+    --lx-white: var(--white, #ffffff);
+    --lx-text: var(--text, #334155);
+    --lx-muted: #64748b;
+    --lx-border: #e2e8f0;
+    --lx-radius: 16px;
+    --lx-shadow: 0 14px 36px rgba(7, 19, 33, 0.08);
+}
+
+.ax24-home {
+    color: var(--lx-text);
+    background: var(--lx-white);
+    overflow-x: hidden;
+}
+
+.ax24-container {
+    max-width: 1200px;
+}
+
+.ax24-section {
+    padding: 84px 0;
+}
+
+.ax24-section-heading {
+    max-width: 740px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+    .ax24-section-heading.ax24-text-left {
+        margin: 0 0 18px;
+        text-align: left;
+    }
+
+.ax24-section-kicker,
+.lx24-kicker {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #9a7611;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.ax24-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+    .ax24-btn:hover {
+        transform: translateY(-2px);
+    }
+
+.ax24-btn-gold {
+    background: linear-gradient(135deg, #e2c056 0%, var(--lx-secondary) 100%);
+    color: var(--lx-dark);
+    box-shadow: 0 10px 24px rgba(212, 175, 55, 0.28);
+}
+
+.ax24-btn-primary {
+    background: var(--lx-primary);
+    color: var(--lx-white);
+}
+
+.ax24-btn-outline-light {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: var(--lx-white);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+    .ax24-btn-outline-light:hover {
+        background: rgba(255, 255, 255, 0.14);
+        color: var(--lx-white);
+    }
+
+/* Section 1: Hero */
+.ax24-hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--lx-dark) 0%, var(--lx-primary) 62%, #1b4369 100%);
+    color: var(--lx-white);
+    padding: 88px 0 78px;
+}
+
+.ax24-hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
+    background-size: 26px 26px;
+    pointer-events: none;
+}
+
+.ax24-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.ax24-eyebrow-light {
+    background: var(--lx-gold-soft);
+    color: #f3d778;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.ax24-hero h1 {
+    font-size: clamp(2.1rem, 4vw, 3.15rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+    .ax24-hero h1 span {
+        color: #f3d778;
+    }
+
+.ax24-hero-lead {
+    font-size: 1.06rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.ax24-hero-subtext {
+    color: rgba(255, 255, 255, 0.78);
+    margin-bottom: 22px;
+}
+
+.ax24-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.lx24-helpline-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(7, 19, 33, 0.55);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+    padding: 10px 16px;
+    margin-bottom: 22px;
+    font-size: 0.95rem;
+}
+
+    .lx24-helpline-pill a {
+        color: #f3d778;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+.ax24-hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.ax24-trust-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.ax24-hero-visual {
+    position: relative;
+}
+
+.ax24-hero-image-wrap {
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 24px 54px rgba(2, 6, 23, 0.45);
+}
+
+.ax24-hero-image {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.ax24-hero-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(7, 19, 33, 0.55) 100%);
+}
+
+.ax24-hero-floating-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--lx-white);
+    color: var(--lx-dark);
+    padding: 12px 16px;
+    border-radius: 14px;
+    box-shadow: var(--lx-shadow);
+    z-index: 2;
+}
+
+.ax24-floating-card-top {
+    top: 18px;
+    left: -18px;
+}
+
+.ax24-floating-card-bottom {
+    bottom: 18px;
+    right: -18px;
+}
+
+.ax24-floating-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--lx-primary);
+    color: #f3d778;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ax24-floating-icon-gold {
+    background: var(--lx-secondary);
+    color: var(--lx-dark);
+}
+
+/* Section 2: Intro */
+.ax24-intro-section {
+    background: var(--lx-light);
+}
+
+.ax24-intro-card {
+    background: var(--lx-white);
+    border: 1px solid var(--lx-border);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--lx-shadow);
+}
+
+.ax24-intro-highlight {
+    background: linear-gradient(160deg, var(--lx-primary) 0%, var(--lx-dark) 100%);
+    color: var(--lx-white);
+    border-radius: 16px;
+    padding: 26px;
+}
+
+    .ax24-intro-highlight i.fa-lightbulb {
+        font-size: 1.5rem;
+        color: #f3d778;
+        margin-bottom: 10px;
+    }
+
+    .ax24-intro-highlight a {
+        color: #f3d778;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+/* Section 3: About */
+.ax24-about-visual {
+    position: relative;
+}
+
+.ax24-about-image {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: var(--lx-shadow);
+}
+
+.ax24-about-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--lx-white);
+    color: var(--lx-dark);
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: var(--lx-shadow);
+}
+
+.ax24-about-caption-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: var(--lx-gold-soft);
+    color: #9a7611;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Section 4: Practice Areas */
+.ax24-practice-section {
+    background: var(--lx-light);
+}
+
+.ax24-practice-card,
+.ax24-benefit-card,
+.ax24-service-card,
+.ax24-court-card,
+.ax24-process-step,
+.ax24-awareness-item {
+    background: var(--lx-white);
+    border: 1px solid var(--lx-border);
+    border-radius: var(--lx-radius);
+    padding: 24px;
+    height: 100%;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .ax24-practice-card:hover,
+    .ax24-service-card:hover,
+    .ax24-court-card:hover,
+    .ax24-process-step:hover {
+        transform: translateY(-4px);
+        border-color: rgba(212, 175, 55, 0.65);
+        box-shadow: var(--lx-shadow);
+    }
+
+.ax24-practice-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--lx-gold-soft);
+    color: var(--lx-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+}
+
+.ax24-card-link,
+.lx24-card-link {
+    color: var(--lx-primary);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+    .ax24-card-link:hover,
+    .lx24-card-link:hover {
+        color: #9a7611;
+    }
+
+.ax24-section-bottom-link {
+    margin-top: 36px;
+    text-align: center;
+}
+
+/* Section 5: Why Choose Us */
+.ax24-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.ax24-benefit-card span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--lx-primary);
+    color: #f3d778;
+    margin-bottom: 12px;
+}
+
+/* Section 6: Featured Services */
+.ax24-services-section {
+    background: var(--lx-white);
+}
+
+.ax24-service-number {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--lx-secondary);
+    margin-bottom: 10px;
+}
+
+.ax24-service-card a {
+    color: var(--lx-primary);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Section 7: Company */
+.ax24-company-section {
+    background: var(--lx-light);
+}
+
+.ax24-company-card {
+    background: linear-gradient(135deg, var(--lx-primary) 0%, var(--lx-dark) 100%);
+    color: var(--lx-white);
+    border-radius: 24px;
+    padding: 42px;
+    box-shadow: var(--lx-shadow);
+}
+
+.ax24-company-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f3d778;
+    margin-bottom: 12px;
+}
+
+.ax24-company-card h2 span {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 6px;
+}
+
+.ax24-company-visual {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(212, 175, 55, 0.32);
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+}
+
+.ax24-company-logo {
+    max-height: 76px;
+    width: auto;
+    margin-bottom: 14px;
+}
+
+.ax24-company-line {
+    height: 2px;
+    width: 64px;
+    background: var(--lx-secondary);
+    margin: 18px auto;
+}
+
+.ax24-company-values {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    color: #f3d778;
+}
+
+/* Section 8: Location */
+.ax24-location-box {
+    background: var(--lx-light);
+    border: 1px solid var(--lx-border);
+    border-left: 4px solid var(--lx-secondary);
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.ax24-location-icon {
+    font-size: 1.6rem;
+    color: var(--lx-primary);
+    margin-bottom: 12px;
+}
+
+.ax24-location-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0 18px;
+}
+
+    .ax24-location-tags span {
+        background: var(--lx-white);
+        border: 1px solid var(--lx-border);
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+
+.ax24-location-link {
+    color: var(--lx-primary);
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Section 9: Courts */
+.ax24-courts-section {
+    background: var(--lx-light);
+}
+
+.ax24-court-card i {
+    font-size: 1.5rem;
+    color: var(--lx-primary);
+    margin-bottom: 14px;
+}
+
+/* Section 10: Process */
+.ax24-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ax24-process-count {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #9a7611;
+    margin-bottom: 8px;
+}
+
+.ax24-process-icon {
+    font-size: 1.35rem;
+    color: var(--lx-primary);
+    margin-bottom: 12px;
+}
+
+/* Section 11: Awareness */
+.ax24-awareness-section {
+    background: var(--lx-light);
+}
+
+.ax24-awareness-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ax24-awareness-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+    .ax24-awareness-item > span {
+        flex: 0 0 42px;
+        height: 42px;
+        border-radius: 10px;
+        background: var(--lx-primary);
+        color: #f3d778;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+/* Section 12: FAQ */
+.ax24-faq-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.ax24-accordion .accordion-item {
+    border: 1px solid var(--lx-border);
+    border-radius: 12px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.ax24-accordion .accordion-button {
+    font-weight: 600;
+    color: var(--lx-primary);
+    background: var(--lx-white);
+}
+
+    .ax24-accordion .accordion-button:not(.collapsed) {
+        background: var(--lx-light);
+        color: var(--lx-primary);
+        box-shadow: none;
+    }
+
+/* Section 13: CTA */
+.ax24-cta-section {
+    background: linear-gradient(135deg, var(--lx-dark) 0%, var(--lx-primary) 100%);
+    color: var(--lx-white);
+    padding: 76px 0;
+    text-align: center;
+}
+
+.ax24-cta-kicker {
+    color: #f3d778;
+}
+
+.ax24-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+@media (max-width: 991.98px) {
+    .ax24-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ax24-floating-card-top,
+    .ax24-floating-card-bottom {
+        position: static;
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .ax24-benefit-grid,
+    .ax24-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ax24-company-card,
+    .ax24-intro-card {
+        padding: 24px;
+    }
+}

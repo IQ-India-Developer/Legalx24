@@ -1,9 +1,7 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
-using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Web;
@@ -27,9 +25,8 @@ namespace Legalx24
         public static DataTable _GetLocation()
         {
             Page page = HttpContext.Current.Handler as Page;
-            DataTable _DataTable = new DataTable();//IsActive=1 AND
+            DataTable _DataTable = new DataTable();
             SqlDataAdapter _DataAdapter;
-            // _DataAdapter = new SqlDataAdapter("Select   ID, Title, displayname, isactive from City where isactive=1 AND CountryCode IN (" + System.Configuration.ConfigurationManager.AppSettings["Country"] + ")", System.Configuration.ConfigurationManager.ConnectionStrings["Locationlive"].ConnectionString);
             _DataAdapter = new SqlDataAdapter("SELECT city_name FROM cities", ConfigurationManager.ConnectionStrings["S24"].ConnectionString);
             _DataAdapter.Fill(_DataTable);
             return _DataTable;
@@ -43,7 +40,7 @@ namespace Legalx24
 
             StringBuilder _ContentText = new StringBuilder();
 
-            DataTable _DataTable = _GetDataTable24("select * from SiteContent where ID=" + _PageId);
+            DataTable _DataTable = _GetDataTable24("select * from CMSContent where ID=" + _PageId + " AND SiteName='Legalx24'");
             if (_DataTable != null && _DataTable.Rows.Count > 0)
             {
                 Page page = HttpContext.Current.Handler as Page;
@@ -54,14 +51,19 @@ namespace Legalx24
                     page.Title = Convert.ToString(HttpContext.Current.Session["City"]) + " | " +
                     Convert.ToString(_DataTable.Rows[0]["PAGETITLE"])
                     .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
-                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                    .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                    .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]));
                 //Add Keywords Meta Tag
                 HtmlMeta keywords = new HtmlMeta();
                 keywords.HttpEquiv = "keywords";
                 keywords.Name = "keywords";
                 keywords.Content = Convert.ToString(_DataTable.Rows[0]["metakey"])
                     .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
-                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"])); page.Header.Controls.Add(keywords);
+                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                    .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                    .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]));
+                page.Header.Controls.Add(keywords);
 
                 //Add Description Meta Tag
                 HtmlMeta description = new HtmlMeta();
@@ -70,18 +72,24 @@ namespace Legalx24
                 description.Content =
                 Convert.ToString(_DataTable.Rows[0]["Description"])
                 .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
-                .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]));
                 if (Convert.ToString(ConfigurationManager.AppSettings["SityOnly"]).Equals("0") && ConfigurationManager.AppSettings["Cities"].Contains(Convert.ToString(HttpContext.Current.Session["City"]).ToLower()))
                     description.Content = Convert.ToString(HttpContext.Current.Session["City"]) + " | " +
                     Convert.ToString(_DataTable.Rows[0]["Description"])
                     .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
-                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                    .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                    .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"])); ;
                 page.Header.Controls.Add(description);
                 if (_LiteralHeader != null)
                     _LiteralHeader.Text =
                     Convert.ToString(_DataTable.Rows[0]["PageHeader"])
                     .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
-                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                    .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                    .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                    .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"])); 
                 
                 _Literal.Text = HttpUtility.HtmlDecode(
                     Convert.ToString(_DataTable.Rows[0]["PageContent"])
@@ -89,13 +97,58 @@ namespace Legalx24
                     .Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
                     .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
                     .Replace("_#SiteURL#_", Convert.ToString(ConfigurationManager.AppSettings["HostURL"]))
+                    .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                    .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]))
                 );
             }
 
 
             return _ContentText.ToString();
         }
+        public static DataTable GetLinkedSites()
+        {
+            DataTable dt = new DataTable();
 
+            string conStr = ConfigurationManager.ConnectionStrings["S24"].ConnectionString;
+
+            using (SqlConnection con = new SqlConnection(conStr))
+            {
+                string query = @"SELECT id, title, siteurl, logiurl
+                         FROM LinkSites
+                         WHERE active = 1
+                         ORDER BY id ASC";
+
+                using (SqlCommand cmd = new SqlCommand(query, con))
+                {
+                    using (SqlDataAdapter da = new SqlDataAdapter(cmd))
+                    {
+                        da.Fill(dt);
+                    }
+                }
+            }
+
+            return dt;
+        }
+        public static string GenerateUrlSegment(string value)
+        {
+            if (string.IsNullOrWhiteSpace(value))
+                return "";
+
+            value = value.Trim();
+
+            // Special characters remove
+            value = Regex.Replace(value, @"[^a-zA-Z0-9\s-]", "");
+
+            // Multiple spaces -> single space
+            value = Regex.Replace(value, @"\s+", " ").Trim();
+            // Space -> hyphen
+            value = value.Replace(" ", "-");
+
+            // Multiple hyphens -> single hyphen
+            value = Regex.Replace(value, @"-+", "-");
+
+            return value;
+        }
 
         public static string _SetPageContents(Literal _PageContent, Literal _PageHeader, DataList _DataList)
         {
@@ -111,29 +164,36 @@ namespace Legalx24
                     string servicePart = widget.Split(new string[] { "-in-" }, StringSplitOptions.None)[0];
 
                     string Val = servicePart + "-in-_#City#_"; _LinkTitle = Convert.ToString(page.RouteData.Values["WidgetType"]).ToLower().Split(_Spliter, StringSplitOptions.None)[0];
-                    DataTable _DataTable = _GetDataTable24(String.Format("Select * from SiteContent where Title='{0}'", Val.Replace("-", " ")));
+                    DataTable _DataTable = _GetDataTable24(String.Format("SELECT * FROM CMSContent WHERE Title='" + Val.Replace("'", "''") + "' AND SiteName='Legalx24'"));
 
                     if (_DataTable != null && _DataTable.Rows.Count > 0)
                     {
                         string _PageId = Convert.ToString(_DataTable.Rows[0]["ID"]);
                         //Add Page Title
-                        page.Title = Convert.ToString(_DataTable.Rows[0]["PageTitle"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                        page.Title = Convert.ToString(_DataTable.Rows[0]["PageTitle"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                            .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"])).Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]));
                         //Add Keywords Meta Tag
                         HtmlMeta keywords = new HtmlMeta();
                         keywords.HttpEquiv = "keywords";
                         keywords.Name = "keywords";
-                        keywords.Content = Convert.ToString(_DataTable.Rows[0]["MetaKey"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                        keywords.Content = Convert.ToString(_DataTable.Rows[0]["MetaKey"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"])).Replace("_#SName#_", Convert.ToString(HttpContext.Current.Session["SiteName"])).Replace("_#Lawyer#_", Convert.ToString(HttpContext.Current.Session["Legalword"])).Replace("_#Lawyers#_", Convert.ToString(HttpContext.Current.Session["Legalwords"]));
                         page.Header.Controls.Add(keywords);
 
                         //Add Description Meta Tag
                         HtmlMeta description = new HtmlMeta();
                         description.HttpEquiv = "description";
                         description.Name = "description";
-                        description.Content = Convert.ToString(_DataTable.Rows[0]["Description"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                        description.Content = Convert.ToString(_DataTable.Rows[0]["Description"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]))
+                            .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                            .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]));
                         page.Header.Controls.Add(description);
                         if (_PageHeader != null)
-                            _PageHeader.Text = Convert.ToString(_DataTable.Rows[0]["PageHeader"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
-                        _PageContent.Text = HttpUtility.HtmlDecode(Convert.ToString(_DataTable.Rows[0]["PageContent"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"])));
+                            _PageHeader.Text = Convert.ToString(_DataTable.Rows[0]["PageHeader"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"]))
+                                .Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"]));
+                        _PageContent.Text = HttpUtility.HtmlDecode(Convert.ToString(_DataTable.Rows[0]["PageContent"]).Replace("_#City#_", Convert.ToString(HttpContext.Current.Session["City"])).Replace("_#Area#_", Convert.ToString(HttpContext.Current.Session["Area"])))
+                            .Replace("_#Legal#_", Convert.ToString(HttpContext.Current.Session["Legal"]))
+                            .Replace("_#Laws#_", Convert.ToString(HttpContext.Current.Session["Laws"]))
+                        ;
                         if (!String.IsNullOrEmpty(Convert.ToString(_DataTable.Rows[0]["LinkTitle"])))
                             _LinkTitle = Convert.ToString(_DataTable.Rows[0]["LinkTitle"]);
 
@@ -277,6 +337,7 @@ namespace Legalx24
             str = Regex.Replace(str, @"-+", "-");
             return str;
         }
+
 
     }
 }
